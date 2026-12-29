@@ -1,0 +1,4 @@
+100,Ekran,Orijinal,Apple,iPhone 15 Pro,5
+100,Ekran,OLED,Apple,iPhone 14,8
+100,Ekran,A Kalite,Samsung,Galaxy S24,4
+200001,Hoparlör,Tek,Apple,iPhone 13,6

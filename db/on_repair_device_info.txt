@@ -1,0 +1,4 @@
+ , , , , , , 
+100,Apple,iPhone 15 Pro,Siyah,Ekran kirik,100001,500001,10.01.2026
+100,Samsung,Galaxy S24,Gri,Batarya degisimi,100002,500002,12.01.2026
+200001,Apple,iPhone 14,Mavi,Sarj soketi arizasi,100003,500003,14.01.2026
